@@ -1,0 +1,8 @@
+node_modules
+.runtime
+.git
+.gitignore
+deploy/certs
+deploy/.env
+*.log
+start.cmd
