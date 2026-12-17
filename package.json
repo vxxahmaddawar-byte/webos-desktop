@@ -1,0 +1,14 @@
+{
+  "name": "webos-scramjet",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "webOS desktop with a working Scramjet browser proxy and local Wisp server",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "dependencies": {
+    "@mercuryworkshop/proxy-bootstrap": "0.0.5",
+    "ws": "^8.23.1"
+  }
+}
